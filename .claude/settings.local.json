@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "PowerShell($nb = Get-Content \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\\\\MP.ipynb\" -Raw | ConvertFrom-Json; Write-Host \"Cell count: $\\($nb.cells.Count\\)\"; Write-Host \"nbformat: $\\($nb.nbformat\\).$\\($nb.nbformat_minor\\)\"; for \\($i=0; $i -lt $nb.cells.Count; $i++\\) { $src = $nb.cells[$i].source -join ''; $preview = $src.Substring\\(0, [Math]::Min\\(80, $src.Length\\)\\) -replace \"`n\",\" \"; Write-Host \"[$i] $\\($nb.cells[$i].cell_type\\): $preview\" })",
+      "PowerShell(python3 -c \"import json; nb = json.load\\(open\\('C:/Users/Octav/Desktop/Simultaneous Games v2/RPS.ipynb'\\)\\); print\\(json.dumps\\(nb['metadata'], indent=2\\)\\); print\\('nbformat:', nb.get\\('nbformat'\\), nb.get\\('nbformat_minor'\\)\\); print\\('num cells:', len\\(nb['cells']\\)\\); [print\\(i, c['cell_type'], c.get\\('id','?'\\), repr\\(c['source'][:80] if isinstance\\(c['source'], str\\) else \\(c['source'][0][:60] if c['source'] else ''\\)\\)\\) for i, c in enumerate\\(nb['cells']\\)]\")",
+      "PowerShell(py *)",
+      "Bash(py rebuild_integrated.py)",
+      "Bash(python3 -c ' *)",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; $i = 0; foreach \\($c in $nb.cells\\) { Write-Host \"$i $\\($c.id\\) $\\($c.cell_type\\) $\\(\\($c.source -join '' | Select-Object -First 1\\).ToString\\(\\).Substring\\(0, [Math]::Min\\(60, \\($c.source -join ''\\).Length\\)\\)\\)\"; $i++ })",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; Write-Host \"Cell 31 ID: $\\($nb.cells[31].id\\)\"; Write-Host \"Cell 32 ID: $\\($nb.cells[32].id\\)\")",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; Write-Host \"nbformat: $\\($nb.nbformat\\)\"; $nb.cells[31] | ConvertTo-Json -Depth 2 | Select-Object -First 10)",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; $i = 0; foreach \\($c in $nb.cells\\) { $src = \\($c.source -join ''\\).Substring\\(0, [Math]::Min\\(70, \\($c.source -join ''\\).Length\\)\\); Write-Host \"$i [$\\($c.cell_type\\)] $src\"; $i++ })",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; $total = $nb.cells.Count; Write-Host \"Total celdas: $total\"; $last = $nb.cells[$total - 1]; Write-Host \"Última celda tipo: $\\($last.cell_type\\)\"; Write-Host \"Primeros 80 chars: $\\(\\($last.source -join ''\\).Substring\\(0, [Math]::Min\\(80, \\($last.source -join ''\\).Length\\)\\)\\)\")",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; $nb = Get-Content 'MP.ipynb' | ConvertFrom-Json; $i = 0; foreach \\($c in $nb.cells\\) { $src = \\($c.source -join ''\\); $preview = $src.Substring\\(0, [Math]::Min\\(60, $src.Length\\)\\).Replace\\(\"`n\",\" \"\\); Write-Host \"$i [$\\($c.cell_type\\)] $preview\"; $i++ })",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(& \"$env:USERPROFILE\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" -c \"import matplotlib, tqdm, pathlib; print\\('matplotlib', matplotlib.__version__\\)\" 2>&1; & \"$env:USERPROFILE\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" -c \"import sys; sys.path.insert\\(0, r'C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2'\\); from games.mp import MP; from agents.fictitiousplay import FictitiousPlay; print\\('imports OK'\\)\" 2>&1)",
+      "PowerShell(cd \"C:\\\\Users\\\\Octav\\\\Desktop\\\\Simultaneous Games v2\"; & \"$env:USERPROFILE\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" _gen_comparacion_5agentes.py 2>&1)",
+      "Bash(\"C:\\\\Users\\\\Octav\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" _gen_mp.py)",
+      "Bash(\"C:\\\\Users\\\\Octav\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" _gen_rps.py)",
+      "Bash(\"C:\\\\Users\\\\Octav\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" _gen_blotto.py)",
+      "Bash(\"C:\\\\Users\\\\Octav\\\\miniconda3\\\\envs\\\\mult_agentes\\\\python.exe\" _gen_foraging.py)",
+      "Bash(Remove-Item _gen_mp.py, _gen_rps.py, _gen_blotto.py, _gen_foraging.py)",
+      "mcp__ide__executeCode",
+      "Bash(py -c ' *)",
+      "Bash(del *)",
+      "Bash(conda run -n mult_agentes python -c ' *)",
+      "Bash(cmd *)"
+    ]
+  }
+}
